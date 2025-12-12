@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Pizza Margherita",
+    "price": 3000,
+    "image": "https://i.imgur.com/u8d8mQ6.jpg",
+    "description": "Pizza classique avec mozzarella, tomates fraîches et basilic.",
+    "category": "Pizza"
+  },
+  {
+    "id": 2,
+    "name": "Pizza Pepperoni",
+    "price": 3500,
+    "image": "https://i.imgur.com/8ePq2BI.jpg",
+    "description": "Pizza garnie généreusement de pepperoni et fromage fondant.",
+    "category": "Pizza"
+  },
+  {
+    "id": 3,
+    "name": "Burger Classique",
+    "price": 3500,
+    "image": "https://i.imgur.com/0umadnY.jpg",
+    "description": "Burger au bœuf, salade, tomate, fromage et sauce maison.",
+    "category": "Burger"
+  },
+  {
+    "id": 4,
+    "name": "Burger Double Cheese",
+    "price": 4500,
+    "image": "https://i.imgur.com/MYcTeDf.jpg",
+    "description": "Double steak, double fromage, sauce spéciale.",
+    "category": "Burger"
+  },
+  {
+    "id": 5,
+    "name": "Frite Maison",
+    "price": 1500,
+    "image": "https://i.imgur.com/iMZf7hO.jpg",
+    "description": "Frites fraîches croustillantes faites sur place.",
+    "category": "Accompagnement"
+  },
+  {
+    "id": 6,
+    "name": "Poulet Braisé",
+    "price": 4000,
+    "image": "https://i.imgur.com/CiY90yQ.jpg",
+    "description": "Demi-poulet braisé servi avec légumes.",
+    "category": "Grillade"
+  },
+  {
+    "id": 7,
+    "name": "Alloco Poisson",
+    "price": 3000,
+    "image": "https://i.imgur.com/4w8g1BJ.jpg",
+    "description": "Alloco accompagné de poisson frit et sauce tomate.",
+    "category": "Africain"
+  },
+  {
+    "id": 8,
+    "name": "Riz Sauce Arachide",
+    "price": 2500,
+    "image": "https://i.imgur.com/mRf8n6F.jpg",
+    "description": "Plat africain populaire avec viande tendre.",
+    "category": "Africain"
+  },
+  {
+    "id": 9,
+    "name": "Tacos Poulet",
+    "price": 3500,
+    "image": "https://i.imgur.com/lEJkU4m.jpg",
+    "description": "Tacos au poulet, frites, fromage et sauce fromagère.",
+    "category": "Tacos"
+  },
+  {
+    "id": 10,
+    "name": "Tacos Viande",
+    "price": 3800,
+    "image": "https://i.imgur.com/6qHi2Ws.jpg",
+    "description": "Tacos viande hachée savoureux.",
+    "category": "Tacos"
+  },
+  {
+    "id": 11,
+    "name": "Spaghetti Bolognaise",
+    "price": 3000,
+    "image": "https://i.imgur.com/6pQWqYB.jpg",
+    "description": "Spaghetti à la sauce tomate et viande hachée.",
+    "category": "Pâtes"
+  },
+  {
+    "id": 12,
+    "name": "Salade César",
+    "price": 2500,
+    "image": "https://i.imgur.com/4V3qZkC.jpg",
+    "description": "Salade avec poulet grillé, parmesan et sauce césar.",
+    "category": "Salade"
+  },
+  {
+    "id": 13,
+    "name": "Crêpe Nutella",
+    "price": 2000,
+    "image": "https://i.imgur.com/WuHkR4z.jpg",
+    "description": "Crêpe sucrée faite maison.",
+    "category": "Dessert"
+  },
+  {
+    "id": 14,
+    "name": "Milkshake Vanille",
+    "price": 1800,
+    "image": "https://i.imgur.com/v6uGzH0.jpg",
+    "description": "Milkshake doux et crémeux.",
+    "category": "Boisson"
+  },
+  {
+    "id": 15,
+    "name": "Milkshake Chocolat",
+    "price": 1800,
+    "image": "https://i.imgur.com/rk5eSsb.jpg",
+    "description": "Milkshake chocolat onctueux.",
+    "category": "Boisson"
+  }
+]
